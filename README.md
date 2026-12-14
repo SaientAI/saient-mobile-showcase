@@ -1,72 +1,62 @@
-<div align="center">
+# Saient for Android
 
-# Saient Mobile
+**Offline AI chat, image generation and short videos on your phone.** Saient 0.2.0 is available on Google Play. Download the models you want while connected, then generate locally on supported hardware.
 
-### Your phone. Your AI. No cloud inference required.
+**[Get Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)** · [Check your phone](https://saient.co.uk/mobile#requirements) · [Watch the 720p test](https://saient.co.uk/wan-5b-on-android)
 
-**Offline AI chat · On-device SDXL-Lightning images · Local video editing · Experimental Android AI video research**
+[![A blue kingfisher spreads its wings in a Wan 5B clip made on a Galaxy S26 Ultra](https://saient.co.uk/assets/saient-020/feature-graphic-1024x500.png)](https://saient.co.uk/mobile#wan-research)
 
-[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=uk.co.saient.app)
-[![Local-first](https://img.shields.io/badge/Inference-On--Device-2563eb)](https://saient.co.uk/mobile)
-[![Google Play](https://img.shields.io/badge/App-Google%20Play-111827?logo=googleplay)](https://play.google.com/store/apps/details?id=uk.co.saient.app)
+[Play the five-second kingfisher clip](https://saient.co.uk/assets/saient-020/kingfisher.mp4) · [Get the prompt, seed and opening frame](https://saient.co.uk/mobile#wan-research)
 
-**[See Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)**
+## What runs offline?
 
-[Official Android page](https://saient.co.uk/mobile) · [Mobile privacy policy](https://saient.co.uk/mobile-privacy)
+- **Chat and Agent** can draft a scene, a photo edit or a shot. Review the plan before generating.
+- **Image** can compare prompts at a shared seed, redraw a selection or recolour part of a picture. Open the Lantern example to try Recolour before downloading an image model.
+- **Video** can generate new motion from text or a still using Wan 2.2 TI2V 5B on supported phones. Brush over the area that should move, continue a shot from its final frame or join compatible clips.
+- **Build** lets you preview a small local web project and undo style changes.
 
-</div>
+Local generation needs no Saient account, API key or paid cloud credits. Catalogue checks, model downloads, requested web searches, external links and sending a report use the network.
 
----
+## What does a phone render look like?
 
-## AI on your Android phone
+We made these silent clips in Android 0.2.0 test builds on a Samsung Galaxy S26 Ultra (SM-S948B). Each link opens the original MP4. The times cover individual runs up to preview, including any cooling pauses. They vary with the phone, scene and settings.
 
-Saient Mobile is a local-first Android AI app. Download supported models, then run chat and image generation on your own phone rather than sending prompts to a cloud inference service. It also includes a local video maker for editing your existing media.
+| Example | Output at 16 fps | Time to preview |
+| --- | --- | ---: |
+| [Kingfisher](https://saient.co.uk/assets/saient-020/kingfisher.mp4) | 624 × 352 · 81 frames | 17 min 43 s |
+| [Paper sailboat](https://saient.co.uk/assets/saient-020/boat.mp4) | 624 × 352 · 33 frames | 8 min 56 s |
+| [Paper sailboat in HD](https://saient.co.uk/assets/saient-020/boat-hd.mp4) | 1280 × 720 · 33 frames | 44 min 22 s |
 
-| Feature | Current Google Play release |
+The bird opens its wings but stays close to the branch. In the boat clip, the sail flexes with the water. [Compare the original with a motion edit](https://saient.co.uk/wan-5b-on-android) to see what the brush changes.
+
+### One prompt, four outputs
+
+> A red ceramic mug on the left and a blue ceramic teapot on the right, both on a wooden table, a plain green wall behind them, sunlight from the left.
+
+| Lightning Fast | Lightning Quality | Lightning Ultra | FLUX.2 Klein 4B |
+| --- | --- | --- | --- |
+| ![Two cups stacked together](https://saient.co.uk/assets/saient-020/table-fast.webp) | ![Striped mug against red and green](https://saient.co.uk/assets/saient-020/table-quality.webp) | ![Striped mug with fabric behind it](https://saient.co.uk/assets/saient-020/table-ultra.webp) | ![Red mug to the left of a blue teapot](https://saient.co.uk/assets/saient-020/table-klein.webp) |
+| 12.52 s | 17.05 s | 24.10 s | 74.79 s |
+
+These are compressed previews. Each native request used seed 1210 and a 512 × 512 canvas. [See the settings and repeat the test](https://saient.co.uk/android-image-generator).
+
+## Check before downloading
+
+The app is free for ages 16 and over. Check Google Play for app compatibility, then open **Models** to see which models fit your phone. Allow extra space for setup and your creations.
+
+| Tool | Requirements |
 | --- | --- |
-| **Offline AI chat** | Run supported local GGUF language models |
-| **On-device AI image generation** | Create images with SDXL-Lightning presets on supported Vulkan-capable devices |
-| **Offline video maker** | Combine existing music, images, clips or animated visuals and export MP4 |
-| **Wan text-to-video / image-to-video generation** | **Experimental development; not included in the current Play release** |
+| Chat | A local language model that fits available memory |
+| SDXL-Lightning | Compatible graphics and sufficient free memory |
+| FLUX.2 Klein 4B | Galaxy SM-S948B with a successful graphics check · about 5.3 GB |
+| Wan 2.2 5B | Arm64 Snapdragon SM8850 with at least 10 GiB system RAM · about 13.7 GB transferred and 6.5 GB stored |
 
-## On-device AI video generation: development
+Use an unmetered connection for Wan and Klein setup. Video can take minutes and use significant battery power. Local checks may block requests or results. Use Report in the app to flag a problem.
 
-Saient is actively experimenting with **local Wan AI video generation on Android**, including short clips and mobile GPU optimisation on Samsung Galaxy hardware. The goal is to generate AI video directly on a phone without a cloud rendering service.
+## Release and links
 
-**Important:** The video maker in the current Play release edits existing media; it does **not** generate new AI motion from a text prompt or still image. The Wan video-generation work is experimental. Device support, resolution, rendering times and public availability are not yet guaranteed.
+**Saient: Offline AI & Video** · Android 0.2.0 (104) · 14 December 2026 · `uk.co.saient.app`
 
-We intend to add verified Android screen recordings, sample clips, device specifications and measured results as development builds are validated.
+[Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) · [Release notes](https://saient.co.uk/changelog#android-020) · [Screenshots and media](https://saient.co.uk/mobile#press) · [Help](https://saient.co.uk/help#android) · [Privacy](https://saient.co.uk/mobile-privacy) · [Terms](https://saient.co.uk/terms)
 
-## Why local-first?
-
-- **Your device does the inference.** Supported chat and image models run locally after download.
-- **No account or API key required** for the current mobile app.
-- **Keep control of your output.** Save and share generated content when you choose.
-- **Optional connectivity.** Model catalogues and downloads, requested web lookups, opened links and optional safety reports use the network. See the [mobile privacy policy](https://saient.co.uk/mobile-privacy) for details.
-
-## Requirements
-
-Saient Mobile is built for supported **ARM64 Android** devices. Image generation needs a compatible **Vulkan GPU**, available memory and storage for the model you select. Performance differs between phones and model presets. The experimental Wan video pipeline may require substantially more resources than the currently released features.
-
-For current functionality and supported downloads, consult the [official Saient Mobile page](https://saient.co.uk/mobile).
-
-## Download and learn more
-
-- **[Saient Mobile on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)**
-- [Saient Mobile product page](https://saient.co.uk/mobile)
-- [Saient privacy policy](https://saient.co.uk/mobile-privacy)
-- [Saient website](https://saient.co.uk)
-
-## About this repository
-
-This public repository is **a product showcase and download landing page only**. It does **not** publish the Saient Mobile application source code, signing keys, build configuration, private assets or model weights.
-
-For authoritative release status, use [saient.co.uk/mobile](https://saient.co.uk/mobile) and the Google Play listing.
-
----
-
-<div align="center">
-
-**AI that runs where you do.**
-
-</div>
+This repository is the public product showcase. The [earlier Wan 2.1 Android experiment](https://github.com/SaientAI/saient) documents the previous implementation. The current app is distributed through Google Play.
