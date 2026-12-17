@@ -1,0 +1,110 @@
+name: Device benchmark report
+description: Share a local generation result, repeated test or failed attempt.
+title: "[Benchmark] Device / model"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping document real device results. Read [BENCHMARKS.md](https://github.com/SaientAI/saient-mobile-showcase/blob/main/BENCHMARKS.md) for the method.
+        This is a public issue. Do not include serial numbers, IMEI, account identifiers, private prompts or personal photos. Attachments are optional. A submitted report is self-reported until reviewed; it is not automatically an independent verification.
+        If generation could not start, describe the error and write "not applicable" for unavailable settings or timings.
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Relationship to Saient
+      description: Disclose whether you work on, or received support to test, Saient.
+      options:
+        - Independent user; no Saient affiliation or testing payment
+        - Saient founder, employee or contributor
+        - Invited or compensated tester; details below
+        - Another relationship; details below
+    validations:
+      required: true
+  - type: textarea
+    id: device-and-build
+    attributes:
+      label: Device and app
+      description: Include what you can verify. Use unknown for missing fields; no unique device identifiers.
+      placeholder: |
+        Device model:
+        SoC / GPU:
+        RAM:
+        Android version / graphics driver if known:
+        Saient version and build:
+        Test date:
+        Relationship details if applicable:
+    validations:
+      required: true
+  - type: textarea
+    id: workload
+    attributes:
+      label: Model and generation settings
+      description: A named public example is enough. The actual prompt and input image are optional.
+      placeholder: |
+        Image or video:
+        Model / preset / passes or steps:
+        Model hash / quantization / backend, if known:
+        Dimensions / image count:
+        Seed:
+        Video frames / fps / motion settings, if applicable:
+        Public example name, or private workload description:
+        Changes from the documented example:
+    validations:
+      required: true
+  - type: textarea
+    id: timing
+    attributes:
+      label: Timing boundary and run results
+      description: Include failures and actual attempt count. Five warmed image attempts are suggested; one video run is enough. Model-only timing is optional and must be measured separately.
+      placeholder: |
+        Timing start and stop:
+        Model loading included?:
+        First run after app restart (separate):
+        Warmed attempt 1: duration / outcome
+        Warmed attempt 2: duration / outcome
+        Warmed attempt 3: duration / outcome
+        Warmed attempt 4: duration / outcome
+        Warmed attempt 5: duration / outcome
+        Successful / attempted counts:
+        Successful-run median and min–max, if calculated:
+        Failures, cancellations, waits or cooling pauses:
+        Model-only timing and its source, if measured:
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Conditions
+      description: Report unknown values honestly. Do not disable thermal protections.
+      placeholder: |
+        First-run definition / model already loaded?:
+        Charging / battery percentage / power mode:
+        Case, fan or other cooling:
+        Starting and ending temperatures, sensor and unit (or unknown):
+        Gaps between attempts / other workloads:
+        Screen recording enabled?:
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network state during generation
+      options:
+        - Airplane mode on; Wi-Fi off; other network paths disconnected
+        - Network disconnected by another method; described below
+        - Connected during the run
+        - Unknown or not recorded
+    validations:
+      required: true
+  - type: textarea
+    id: optional-evidence
+    attributes:
+      label: Optional evidence and limitations
+      description: Attach only material you choose to make public. Redact notifications, local paths, identifiers and private content. No attachment is required.
+      placeholder: |
+        Optional public prompt / output / recording / redacted log:
+        Network evidence or alternative disconnection method:
+        What worked or failed visually:
+        Missing information or other limitations:
+    validations:
+      required: false

@@ -1,0 +1,647 @@
+{
+  "schema_version": 1,
+  "title": "Saient Android published demonstrations",
+  "sources_checked_on": "2026-12-17",
+  "maintainer": "Saient",
+  "source_readme_blob_sha": "e68be53fce944de6567ad1539cbdaccc528aa922",
+  "methodology_url": "https://github.com/SaientAI/saient-mobile-showcase/blob/main/BENCHMARKS.md",
+  "status": "First-party published examples; no independent reproduction recorded in this dataset.",
+  "null_semantics": "Not published or not verified from the cited sources. Null is not zero, a failed test, or lack of support.",
+  "reproduced_semantics": "True only after a separate reproduction has been reviewed and linked; false means none is recorded here.",
+  "timing_note": "Reported seconds preserve source boundaries. End-to-end and model-only fields remain null when their boundaries were not documented separately.",
+  "examples": [
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "table-lightning-fast",
+      "kind": "image",
+      "model": {
+        "name": "SDXL-Lightning",
+        "preset": "Fast",
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 512,
+        "height": 512,
+        "steps": 2,
+        "steps_source_label": "passes",
+        "seed": 1210,
+        "image_count": 1,
+        "detail": "Full detail",
+        "prompt": "A red ceramic mug on the left and a blue ceramic teapot on the right, both on a wooden table, a plain green wall behind them, sunlight from the left.",
+        "negative_prompt": ""
+      },
+      "timing": {
+        "reported_seconds": 12.52,
+        "reported_scope": "native generation and review",
+        "start_event": null,
+        "stop_event": null,
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": null,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "preview_url": "https://saient.co.uk/assets/saient-020/table-fast.webp",
+        "preview_format": "WebP",
+        "preview_is_compressed": true,
+        "original_url": null
+      },
+      "sources": [
+        "https://saient.co.uk/android-image-generator",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One published run, not an average or an independent test.",
+        "A shared seed across different models does not establish identical noise, equal compute or overall quality equivalence."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "table-lightning-quality",
+      "kind": "image",
+      "model": {
+        "name": "SDXL-Lightning",
+        "preset": "Quality",
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 512,
+        "height": 512,
+        "steps": 4,
+        "steps_source_label": "passes",
+        "seed": 1210,
+        "image_count": 1,
+        "detail": "Full detail",
+        "prompt": "A red ceramic mug on the left and a blue ceramic teapot on the right, both on a wooden table, a plain green wall behind them, sunlight from the left.",
+        "negative_prompt": ""
+      },
+      "timing": {
+        "reported_seconds": 17.05,
+        "reported_scope": "native generation and review",
+        "start_event": null,
+        "stop_event": null,
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": null,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "preview_url": "https://saient.co.uk/assets/saient-020/table-quality.webp",
+        "preview_format": "WebP",
+        "preview_is_compressed": true,
+        "original_url": null
+      },
+      "sources": [
+        "https://saient.co.uk/android-image-generator",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One published run, not an average or an independent test.",
+        "A shared seed across different models does not establish identical noise, equal compute or overall quality equivalence."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "table-lightning-ultra",
+      "kind": "image",
+      "model": {
+        "name": "SDXL-Lightning",
+        "preset": "Ultra",
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 512,
+        "height": 512,
+        "steps": 8,
+        "steps_source_label": "passes",
+        "seed": 1210,
+        "image_count": 1,
+        "detail": "Full detail",
+        "prompt": "A red ceramic mug on the left and a blue ceramic teapot on the right, both on a wooden table, a plain green wall behind them, sunlight from the left.",
+        "negative_prompt": ""
+      },
+      "timing": {
+        "reported_seconds": 24.1,
+        "reported_scope": "native generation and review",
+        "start_event": null,
+        "stop_event": null,
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": null,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "preview_url": "https://saient.co.uk/assets/saient-020/table-ultra.webp",
+        "preview_format": "WebP",
+        "preview_is_compressed": true,
+        "original_url": null
+      },
+      "sources": [
+        "https://saient.co.uk/android-image-generator",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One published run, not an average or an independent test.",
+        "A shared seed across different models does not establish identical noise, equal compute or overall quality equivalence."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "table-klein-4b",
+      "kind": "image",
+      "model": {
+        "name": "FLUX.2 Klein 4B",
+        "preset": null,
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 512,
+        "height": 512,
+        "steps": 4,
+        "steps_source_label": "passes",
+        "seed": 1210,
+        "image_count": 1,
+        "detail": "Full detail",
+        "prompt": "A red ceramic mug on the left and a blue ceramic teapot on the right, both on a wooden table, a plain green wall behind them, sunlight from the left.",
+        "negative_prompt": ""
+      },
+      "timing": {
+        "reported_seconds": 74.79,
+        "reported_scope": "native generation and review",
+        "start_event": null,
+        "stop_event": null,
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": null,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "preview_url": "https://saient.co.uk/assets/saient-020/table-klein.webp",
+        "preview_format": "WebP",
+        "preview_is_compressed": true,
+        "original_url": null
+      },
+      "sources": [
+        "https://saient.co.uk/android-image-generator",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One published run, not an average or an independent test.",
+        "A shared seed across different models does not establish identical noise, equal compute or overall quality equivalence."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "kingfisher-standard",
+      "kind": "video",
+      "model": {
+        "name": "Wan 2.2 TI2V 5B",
+        "preset": null,
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 624,
+        "height": 352,
+        "frames": 81,
+        "fps": 16,
+        "steps": null,
+        "seed": 2110,
+        "input_example": "In flight",
+        "prompt": "A bright blue kingfisher spreads its wings and takes off from a mossy branch over the river. Slow motion. Fixed camera.",
+        "negative_prompt": null,
+        "orientation": "Landscape",
+        "length": "Long",
+        "match_opening_colours": true,
+        "motion_brush": "off"
+      },
+      "timing": {
+        "reported_seconds": 1063,
+        "reported_scope": "individual run up to preview, including cooling pauses",
+        "start_event": null,
+        "stop_event": "preview",
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": true,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "original_url": "https://saient.co.uk/assets/saient-020/kingfisher.mp4",
+        "format": "MP4",
+        "silent": true
+      },
+      "sources": [
+        "https://saient.co.uk/mobile#wan-research",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One individually identified published example; not a complete repeat-run series.",
+        "Different resolutions and frame counts are different workloads."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "paper-sailboat-standard",
+      "kind": "video",
+      "model": {
+        "name": "Wan 2.2 TI2V 5B",
+        "preset": null,
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 624,
+        "height": 352,
+        "frames": 33,
+        "fps": 16,
+        "steps": null,
+        "seed": null,
+        "input_example": "Paper sailboat",
+        "prompt": null,
+        "negative_prompt": null,
+        "size": "Standard",
+        "match_opening_colours": null,
+        "motion_brush": null
+      },
+      "timing": {
+        "reported_seconds": 536,
+        "reported_scope": "individual run up to preview, including cooling pauses",
+        "start_event": null,
+        "stop_event": "preview",
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": true,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "original_url": "https://saient.co.uk/assets/saient-020/boat.mp4",
+        "format": "MP4",
+        "silent": true
+      },
+      "sources": [
+        "https://saient.co.uk/wan-5b-on-android",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One individually identified published example; not a complete repeat-run series.",
+        "Different resolutions and frame counts are different workloads.",
+        "Additional boat runs mentioned on the source page are not included as measurements in this record."
+      ]
+    },
+    {
+      "record_type": "first_party_demonstration",
+      "first_party_reported": true,
+      "independent": false,
+      "reproduced": false,
+      "published_run_count": 1,
+      "test_date": "2026-12-14",
+      "app": {
+        "name": "Saient",
+        "platform": "Android",
+        "version": "0.2.0",
+        "build_type": "test",
+        "build_number": null,
+        "commit": null
+      },
+      "device": {
+        "name": "Samsung Galaxy S26 Ultra",
+        "model": "SM-S948B",
+        "soc": null,
+        "gpu": null,
+        "ram_gib": null,
+        "android_version": null,
+        "graphics_driver": null
+      },
+      "conditions": {
+        "cold_or_warm": null,
+        "starting_temperature_c": null,
+        "ending_temperature_c": null,
+        "temperature_sensor": null,
+        "battery_percent": null,
+        "charging": null,
+        "power_mode": null,
+        "external_cooling": null,
+        "screen_recording": null
+      },
+      "offline_evidence": {
+        "operation_reported_as_local": true,
+        "independently_verified": false,
+        "continuous_capture_url": null
+      },
+      "replications": [],
+      "failure_count": null,
+      "id": "paper-sailboat-hd",
+      "kind": "video",
+      "model": {
+        "name": "Wan 2.2 TI2V 5B",
+        "preset": null,
+        "sha256": null,
+        "quantization": null,
+        "backend": null
+      },
+      "settings": {
+        "width": 1280,
+        "height": 720,
+        "frames": 33,
+        "fps": 16,
+        "steps": null,
+        "seed": 2110,
+        "input_example": "Origami",
+        "prompt": "The little sailboat drifts slowly to the right. Small ripples spread across the pond and its warm reflection shimmers on the water. Locked camera.",
+        "negative_prompt": null,
+        "orientation": "Landscape",
+        "size": "HD",
+        "match_opening_colours": true,
+        "motion_brush": "off"
+      },
+      "timing": {
+        "reported_seconds": 2662,
+        "reported_scope": "individual run up to preview, including cooling pauses",
+        "start_event": null,
+        "stop_event": "preview",
+        "end_to_end_seconds": null,
+        "model_only_seconds": null,
+        "cooling_pauses_included": true,
+        "successful_run_median_seconds": null,
+        "successful_run_min_seconds": null,
+        "successful_run_max_seconds": null
+      },
+      "output": {
+        "original_url": "https://saient.co.uk/assets/saient-020/boat-hd.mp4",
+        "format": "MP4",
+        "silent": true
+      },
+      "sources": [
+        "https://saient.co.uk/wan-5b-on-android",
+        "https://github.com/SaientAI/saient-mobile-showcase/blob/main/README.md"
+      ],
+      "notes": [
+        "One individually identified published example; not a complete repeat-run series.",
+        "Different resolutions and frame counts are different workloads.",
+        "Additional boat runs mentioned on the source page are not included as measurements in this record."
+      ]
+    }
+  ]
+}
