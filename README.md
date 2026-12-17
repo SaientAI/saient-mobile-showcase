@@ -1,4 +1,4 @@
-# Saient for Android
+# Saient: offline AI for Android
 
 **Offline AI chat, image generation and short videos on your phone.** Saient 0.2.0 is available on Google Play. Download the models you want while connected, then generate locally on supported hardware.
 
@@ -38,7 +38,7 @@ The bird opens its wings but stays close to the branch. In the boat clip, the sa
 | ![Two cups stacked together](https://saient.co.uk/assets/saient-020/table-fast.webp) | ![Striped mug against red and green](https://saient.co.uk/assets/saient-020/table-quality.webp) | ![Striped mug with fabric behind it](https://saient.co.uk/assets/saient-020/table-ultra.webp) | ![Red mug to the left of a blue teapot](https://saient.co.uk/assets/saient-020/table-klein.webp) |
 | 12.52 s | 17.05 s | 24.10 s | 74.79 s |
 
-These are compressed previews. Each native request used seed 1210 and a 512 × 512 canvas. [See the settings and repeat the test](https://saient.co.uk/android-image-generator).
+These are compressed previews of one run per setting in Android 0.2.0 test builds on 14 December 2026. Each native request used seed 1210 and a 512 × 512 canvas; image timings include native generation and review. They are examples, not averages or a comparison against another app. [See the settings](https://saient.co.uk/android-image-generator).
 
 ## Check before downloading
 
@@ -53,6 +53,14 @@ The app is free for ages 16 and over. Check Google Play for app compatibility, t
 
 Use an unmetered connection for Wan and Klein setup. Video can take minutes and use significant battery power. Local checks may block requests or results. Use Report in the app to flag a problem.
 
+## Compare apps and share a device result
+
+Choosing a local Android AI app? Read [Saient vs Local Dream](SAIENT-VS-LOCAL-DREAM.md) for a sourced comparison of workflows, hardware and the evidence available for each app.
+
+To repeat an image example, use the [benchmark guide](BENCHMARKS.md). It separates first-run setup from repeated generation and records unsuccessful runs as well as successful ones. The [published example data](benchmarks/published-examples.json) preserves the original single-run results and marks fields that were not recorded.
+
+If you choose to share your own test, [open a device report](https://github.com/SaientAI/saient-mobile-showcase/issues/new?template=benchmark-report.yml). State your connection to Saient, if any. A useful report can include a slow run, an unsupported device or a failure; favourable feedback is not required. Share only material you are comfortable making public.
+
 ## Release and links
 
 **Saient: Offline AI & Video** · Android 0.2.0 (104) · 14 December 2026 · `uk.co.saient.app`
@@ -60,3 +68,4 @@ Use an unmetered connection for Wan and Klein setup. Video can take minutes and 
 [Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) · [Release notes](https://saient.co.uk/changelog#android-020) · [Screenshots and media](https://saient.co.uk/mobile#press) · [Help](https://saient.co.uk/help#android) · [Privacy](https://saient.co.uk/mobile-privacy) · [Terms](https://saient.co.uk/terms)
 
 This repository is the public product showcase. The [earlier Wan 2.1 Android experiment](https://github.com/SaientAI/saient) documents the previous implementation. The current app is distributed through Google Play.
+
