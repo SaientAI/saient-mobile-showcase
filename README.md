@@ -1,12 +1,18 @@
-# Saient: offline AI for Android
+# Saient · Offline AI image and video generator for Android
 
-**Offline AI chat, image generation and short videos on your phone.** Saient 0.2.0 is available on Google Play. Download the models you want while connected, then generate locally on supported hardware.
+**Turn a prompt into an image, then animate it on your phone.** Saient 0.2.0 is free on Google Play for ages 16+. Chat, image generation and short AI videos run locally after model setup on supported hardware.
 
-**[Get Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)** · [Check your phone](https://saient.co.uk/mobile#requirements) · [Watch the 720p test](https://saient.co.uk/wan-5b-on-android)
+**[Get Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)** · [Check your phone](https://saient.co.uk/mobile#requirements) · [Android benchmarks](https://saient.co.uk/android-ai-benchmarks)
 
-[![A blue kingfisher spreads its wings in a Wan 5B clip made on a Galaxy S26 Ultra](https://saient.co.uk/assets/saient-020/feature-graphic-1024x500.png)](https://saient.co.uk/mobile#wan-research)
+## From a prompt to a moving picture
 
-[Play the five-second kingfisher clip](https://saient.co.uk/assets/saient-020/kingfisher.mp4) · [Get the prompt, seed and opening frame](https://saient.co.uk/mobile#wan-research)
+[![The opening image of a white origami sailboat at dusk, made on a Galaxy S26 Ultra](https://saient.co.uk/assets/saient-020/boat.webp)](https://saient.co.uk/android-ai-benchmarks#motion)
+
+On a Galaxy S26 Ultra, SDXL-Lightning drew this still in **31.85 seconds**. Wan 2.2 TI2V 5B took **8 minutes 56 seconds** to turn it into 33 frames. The sail changed shape. We brushed the water and applied a **14.6-second edit** to the existing clip. That kept the sail steadier and softened the ripples.
+
+[Compare the clips frame by frame](https://saient.co.uk/android-ai-benchmarks#motion) · [Repeat both prompts](https://saient.co.uk/android-ai-benchmarks#recipe) · [Watch the separate 720p render](https://saient.co.uk/wan-5b-on-android)
+
+These are individual Saient 0.2.0 Android test runs from 14 December 2026. The [nine timings, settings and file hashes](https://saient.co.uk/assets/saient-020/android-runs.csv) and [33 frame measurements](https://saient.co.uk/assets/saient-020/motion-frames.csv) are available as CSV files. Video needs arm64 Snapdragon SM8850 and at least 10 GiB of RAM.
 
 ## What runs offline?
 
@@ -27,7 +33,7 @@ We made these silent clips in Android 0.2.0 test builds on a Samsung Galaxy S26 
 | [Paper sailboat](https://saient.co.uk/assets/saient-020/boat.mp4) | 624 × 352 · 33 frames | 8 min 56 s |
 | [Paper sailboat in HD](https://saient.co.uk/assets/saient-020/boat-hd.mp4) | 1280 × 720 · 33 frames | 44 min 22 s |
 
-The bird opens its wings but stays close to the branch. In the boat clip, the sail flexes with the water. [Compare the original with a motion edit](https://saient.co.uk/wan-5b-on-android) to see what the brush changes.
+The bird opens its wings but stays close to the branch. [Get the kingfisher prompt, seed and opening frame](https://saient.co.uk/mobile#wan-research). In the boat clip, the sail flexes with the water. [Compare the original with a motion edit](https://saient.co.uk/wan-5b-on-android) to see what the brush changes.
 
 ### One prompt, four outputs
 
