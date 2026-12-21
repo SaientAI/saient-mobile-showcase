@@ -2,9 +2,17 @@
 
 This page records what Saient has publicly demonstrated and explains how to submit a comparable device report. It is maintained by Saient. The existing results below are **first-party demonstrations**, not independently reproduced benchmarks or estimates of typical performance.
 
-The [machine-readable examples](benchmarks/published-examples.json) preserve the reported timings, source links and missing information. An unknown value is `null`; it does not mean zero, unsupported or tested. Source pages were checked on 17 December 2026.
+The [machine-readable examples](benchmarks/published-examples.json) preserve the 0.2.0 timings, source links and missing information. An unknown value is `null`. Source pages for that dataset were checked on 17 December 2026.
 
-## Published Galaxy S26 Ultra examples
+## Text-to-video in Saient 0.2.1 · 21 December 2026
+
+Saient reports **27 seconds** to generate one short video from a text prompt with the new Wan 2.2 5B engine. [Android 0.2.1 (105)](https://saient.co.uk/changelog#android-021) uses the NPU for text-only input on supported Snapdragon SM8850 phones. The app checks each frame locally before saving.
+
+The figure covers generation. The exact device, clip settings and time to preview for this run have not been published. It stays separate from the earlier image-to-video examples and their downloadable files. Those timings include the wait for a preview. They cannot establish a speedup for the same workload.
+
+[See the timing notes](https://saient.co.uk/android-ai-benchmarks#text-to-video) · [Try a prompt](https://saient.co.uk/mobile#text-to-video)
+
+## Published Galaxy S26 Ultra examples · Saient 0.2.0
 
 These examples used a Samsung Galaxy S26 Ultra, model **SM-S948B**, and Saient Android **0.2.0 test builds**, dated 14 December 2026. The exact test-build identifiers, model hashes, quantization, graphics driver, temperatures and cold/warm state were not published. The current store release is not proof of which individual test build produced each example.
 

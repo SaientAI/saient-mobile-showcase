@@ -1,10 +1,18 @@
 # Saient · Offline AI image and video generator for Android
 
-**Turn a prompt into an image, then animate it on your phone.** Saient 0.2.0 is free on Google Play for ages 16+. Chat, image generation and short AI videos run locally after model setup on supported hardware.
+**Saient 0.2.1 is on Google Play.** In one run, Saient turned a text prompt into a short video in **27 seconds**. The new Wan 2.2 5B engine uses the phone’s neural processing unit (NPU) on supported Android devices. Chat, images and video work offline after model setup.
 
 **[Get Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app)** · [Check your phone](https://saient.co.uk/mobile#requirements) · [Android benchmarks](https://saient.co.uk/android-ai-benchmarks)
 
-## From a prompt to a moving picture
+## Try text-to-video
+
+Install Wan 5B in **Models**, open **Video** and describe your shot. Leave the start and end images empty. Tap **Generate video**, check that **Source** says **Text** and tap **Generate**.
+
+The [27-second result](https://saient.co.uk/android-ai-benchmarks#text-to-video) covers generation for one clip. The phone checks every frame before you can save it. Clip length, resolution and cooling affect how long you wait. A start or end image uses the CPU, and Saient can fall back to the CPU if the NPU is unavailable.
+
+[Copy a sample prompt](https://saient.co.uk/mobile#text-to-video) · [Read the release notes](https://saient.co.uk/changelog#android-021)
+
+## Earlier image-to-video test · Saient 0.2.0
 
 [![The opening image of a white origami sailboat at dusk, made on a Galaxy S26 Ultra](https://saient.co.uk/assets/saient-020/boat.webp)](https://saient.co.uk/android-ai-benchmarks#motion)
 
@@ -57,7 +65,7 @@ The app is free for ages 16 and over. Check Google Play for app compatibility, t
 | FLUX.2 Klein 4B | Galaxy SM-S948B with a successful graphics check · about 5.3 GB |
 | Wan 2.2 5B | Arm64 Snapdragon SM8850 with at least 10 GiB system RAM · about 13.7 GB transferred and 6.5 GB stored |
 
-Use an unmetered connection for Wan and Klein setup. Video can take minutes and use significant battery power. Local checks may block requests or results. Use Report in the app to flag a problem.
+Use an unmetered connection for Wan and Klein setup. Longer clips and image-to-video jobs can take minutes and use significant battery power. Local checks may block requests or results. Use Report in the app to flag a problem.
 
 ## Compare apps and share a device result
 
@@ -69,9 +77,9 @@ If you choose to share your own test, [open a device report](https://github.com/
 
 ## Release and links
 
-**Saient: Offline AI & Video** · Android 0.2.0 (104) · 14 December 2026 · `uk.co.saient.app`
+**Saient: Offline AI & Video** · Android 0.2.1 (105) · 21 December 2026 · `uk.co.saient.app`
 
-[Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) · [Release notes](https://saient.co.uk/changelog#android-020) · [Screenshots and media](https://saient.co.uk/mobile#press) · [Help](https://saient.co.uk/help#android) · [Privacy](https://saient.co.uk/mobile-privacy) · [Terms](https://saient.co.uk/terms)
+[Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) · [Release notes](https://saient.co.uk/changelog#android-021) · [Screenshots and media](https://saient.co.uk/mobile#press) · [Help](https://saient.co.uk/help#android) · [Privacy](https://saient.co.uk/mobile-privacy) · [Terms](https://saient.co.uk/terms)
 
 This repository is the public product showcase. The [earlier Wan 2.1 Android experiment](https://github.com/SaientAI/saient) documents the previous implementation. The current app is distributed through Google Play.
 

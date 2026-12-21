@@ -1,6 +1,6 @@
 # Saient vs Local Dream: choosing local AI on Android
 
-**Reviewed: 17 December 2026**
+**Comparison reviewed on 17 December 2026 · Saient video update added on 21 December 2026**
 
 **Disclosure:** Published by Saient, the developer of one of the apps compared here. This page uses public documentation and Saient’s published examples. It is a developer comparison; we have not completed a controlled speed comparison between the apps.
 
@@ -13,7 +13,7 @@ Saient and Local Dream both bring AI generation onto Android hardware. The usefu
 | Android image generation | SDXL-Lightning and FLUX.2 Klein 4B on supported devices | SD1.5 and SDXL, including custom model import |
 | Local chat | Documented | Not described in the documentation reviewed |
 | Local video generation | Wan 2.2 TI2V 5B on eligible devices | Not described in the documentation reviewed |
-| Acceleration | Quartz’s Android SDXL-Lightning path uses Vulkan | Snapdragon NPU acceleration, plus CPU/GPU paths |
+| Acceleration | Quartz uses Vulkan for SDXL-Lightning. Saient 0.2.1 uses the NPU for text-to-video on supported phones. | Snapdragon NPU acceleration, plus CPU/GPU paths |
 | Other platforms | Windows and Linux products also available | The reviewed app and repository focus on Android |
 | Public implementation information | Product showcase, engine documentation and a public Quartz runtime repository; these do not establish that every component of the shipping app is public | Public source repository; its current LICENSE is CC BY-NC 4.0 |
 
@@ -39,7 +39,9 @@ Quartz’s public documentation describes chat/image execution separately from t
 
 Our S26 Ultra image comparison used a 512 × 512 canvas and reports individual runs: Lightning Fast **12.52 s**, Quality **17.05 s**, Ultra **24.10 s**, and Klein **74.79 s**. These were Android 0.2.0 test builds on 14 December 2026. They are not averages, a general quality ranking or a Local Dream benchmark. [Inspect the outputs and settings](https://saient.co.uk/android-image-generator).
 
-The published Wan example produced 33 frames at 1280 × 720 and 16 fps, reaching preview in **44 min 22 s**. Local video can involve a long wait and cooling pauses. [Watch the original clip and read the test](https://saient.co.uk/wan-5b-on-android).
+In Saient 0.2.1, we reported **27 seconds** to generate one short video from text with Wan 2.2 5B. [What the timing covers](https://saient.co.uk/android-ai-benchmarks#text-to-video).
+
+The earlier 0.2.0 image-to-video example started with a still and produced 33 frames at 1280 × 720 and 16 fps, reaching preview in **44 min 22 s**. Local video can involve a long wait and cooling pauses. [Watch the original clip and read the test](https://saient.co.uk/wan-5b-on-android).
 
 ## How we would compare performance fairly
 
